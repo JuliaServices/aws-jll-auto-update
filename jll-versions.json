@@ -6,7 +6,7 @@
     "aws_checksums_jll": "1.0.1",
     "aws_c_s3_jll": "1.5.3",
     "aws_c_http_jq_jll": "0.10.13",
-    "aws_lc_jll": "4.2.0",
+    "aws_lc_jll": "4.4.0",
     "aws_c_mqtt_jll": "1.1.5",
     "aws_c_iot_jll": "1.0.2",
     "aws_c_cal_jll": "1.0.0",
@@ -16,5 +16,5 @@
     "aws_c_common_jll": "1.0.8",
     "aws_c_auth_jll": "1.2.1"
   },
-  "last_updated": "2026-12-25T03:56:42.043"
+  "last_updated": "2026-12-25T04:00:02.814"
 }
